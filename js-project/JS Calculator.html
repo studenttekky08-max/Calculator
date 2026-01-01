@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/HP/OneDrive/Desktop/index.html/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Calculator</title>
+    <link rel="stylesheet" href="./JS Calculator_files/style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="screen" disabled="" placeholder="0">
+        </div>
+        <div class="buttons">
+            <button class="btn clear" onclick="clearScreen()">C</button>
+            <button class="btn operator" onclick="display(&#39;/&#39;)">/</button>
+            <button class="btn operator" onclick="display(&#39;*&#39;)">×</button>
+            <button class="btn operator" onclick="backspace()">DEL</button>
+            
+            <button class="btn" onclick="display(&#39;7&#39;)">7</button>
+            <button class="btn" onclick="display(&#39;8&#39;)">8</button>
+            <button class="btn" onclick="display(&#39;9&#39;)">9</button>
+            <button class="btn operator" onclick="display(&#39;-&#39;)">-</button>
+            
+            <button class="btn" onclick="display(&#39;4&#39;)">4</button>
+            <button class="btn" onclick="display(&#39;5&#39;)">5</button>
+            <button class="btn" onclick="display(&#39;6&#39;)">6</button>
+            <button class="btn operator" onclick="display(&#39;+&#39;)">+</button>
+            
+            <button class="btn" onclick="display(&#39;1&#39;)">1</button>
+            <button class="btn" onclick="display(&#39;2&#39;)">2</button>
+            <button class="btn" onclick="display(&#39;3&#39;)">3</button>
+            <button class="btn equal" onclick="calculate()">=</button>
+            
+            <button class="btn zero" onclick="display(&#39;0&#39;)">0</button>
+            <button class="btn" onclick="display(&#39;.&#39;)">.</button>
+        </div>
+    </div>
+
+    <script src="./JS Calculator_files/script.js"></script>
+
+</body></html>
